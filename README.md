@@ -20,7 +20,7 @@ Some facts are in several files in `site/`, so change them together:
 
 | Change                           | Files                                                                                                                                      |
 | -------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
-| Tagline, place, bio or work list | `index.html` (text, `title`, `og:title`, `description`, `og:description`), `llms.txt`, `og.png`                                            |
+| Tagline, place, bio or work list | `index.html` (text, `title`, `og:title`, `description`, `og:description`, the JSON-LD `homeLocation`), `llms.txt`, `og.png`                |
 | A profile link                   | `index.html` (the link and the JSON-LD `sameAs` list), `llms.txt`                                                                          |
 | Page colours                     | `style.css`, `favicon.svg` (accent), the `theme-color` tags in `index.html` and `404.html`, `palette` in `tests/display.spec.ts`, `og.png` |
 | Profile picture                  | `julien-roussel.jpg`, `apple-touch-icon.png`, `og.png`                                                                                     |

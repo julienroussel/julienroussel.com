@@ -63,7 +63,7 @@ const layoutIssues = (page: Page): Promise<string[]> =>
         rect: element.getBoundingClientRect(),
       })
     );
-    for (const element of document.querySelectorAll("body *")) {
+    for (const element of document.querySelectorAll("body, body *")) {
       const { left, right } = element.getBoundingClientRect();
       if (left < 0 || right > width + 0.5) {
         issues.push(`${element.tagName} reaches past the screen`);
