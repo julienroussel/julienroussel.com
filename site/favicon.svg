@@ -1,0 +1,15 @@
+<svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <title>Julien Roussel</title>
+  <rect fill="#e56b01" height="64" rx="14" width="64" />
+  <text
+    fill="#17130f"
+    font-family="Helvetica Neue, Arial, sans-serif"
+    font-size="32"
+    font-weight="700"
+    text-anchor="middle"
+    x="32"
+    y="43"
+  >
+    JR
+  </text>
+</svg>

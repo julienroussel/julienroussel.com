@@ -1,0 +1,23 @@
+# Julien Roussel
+
+> Physical & Agentic AI for AgTech
+
+Paris, France
+
+I architect software and lead an engineering team in AgTech. An ex-founder/CTO, I care deeply about quality, simplicity, and building things that last.
+
+I'm building towards a software factory: AI agents take work from idea to production, and people keep the decisions that matter.
+
+## What I work on
+
+- Agent harnesses and context engineering
+- Agent evals and continuous improvement
+- Connecting AI assistants to real products
+- Agent-ready codebases
+
+## Profiles
+
+- [LinkedIn](https://www.linkedin.com/in/rousseljulien/)
+- [GitHub](https://github.com/julienroussel)
+- [X](https://x.com/julienroussel)
+- [Instagram](https://www.instagram.com/julienroussel)

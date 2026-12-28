@@ -1,0 +1,28 @@
+{
+  "$schema": "./tests/node_modules/@biomejs/biome/configuration_schema.json",
+  "extends": ["./tests/node_modules/ultracite/config/biome/core/biome.jsonc"],
+  "overrides": [
+    {
+      // Browsers that lack these properties skip them and lose nothing.
+      "includes": ["site/style.css"],
+      "linter": {
+        "rules": {
+          "suspicious": {
+            "useBaseline": "off"
+          }
+        }
+      }
+    },
+    {
+      // One page is resized and re-read step by step, so the waits are the point.
+      "includes": ["tests/**"],
+      "linter": {
+        "rules": {
+          "performance": {
+            "noAwaitInLoops": "off"
+          }
+        }
+      }
+    }
+  ]
+}

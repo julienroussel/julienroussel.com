@@ -1,0 +1,21 @@
+{
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "ultracite check ..",
+    "fix": "ultracite fix ..",
+    "og": "playwright test --project=og --update-snapshots",
+    "test": "ultracite check .. && tsc && playwright test"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "@biomejs/biome": "2.6.12",
+    "@playwright/test": "1.66.1",
+    "typescript": "7.1.2",
+    "ultracite": "8.4.2"
+  },
+  "packageManager": "pnpm@12.31.0",
+  "engines": {
+    "node": ">=22.18"
+  }
+}
